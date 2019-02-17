@@ -13,7 +13,7 @@ These projects use the GNU Embedded Toolchain for Arm, libopencm3 and sometimes 
 * The FreeRTOS can be downloaded here:
 [https://www.freertos.org/](https://www.freertos.org/)
 
-## Prokects for the STM32f429I-DISC1 board
+## Projects for the STM32f429I-DISC1 board
 ### blink1 
 Blink1 is a small "hello world !" project. It only makes a led blink. It uses the libopencm3 library.
 To build it, just do:
